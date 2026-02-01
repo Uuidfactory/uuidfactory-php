@@ -1,0 +1,10 @@
+# Uruchomienie:
+#   docker compose run --rm php composer install
+#   docker compose run --rm php php examples/basic.php
+#   docker compose run --rm php php examples/batch.php
+services:
+  php:
+    image: composer:2
+    working_dir: /app
+    volumes:
+      - .:/app

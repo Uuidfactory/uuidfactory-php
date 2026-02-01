@@ -1,0 +1,38 @@
+{
+    "name": "uuidfactory/uuidfactory-php",
+    "version": "1.0.0",
+    "description": "PHP client for UUIDFactory API – generate and validate UUIDs online",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "UUIDFactory",
+            "homepage": "https://uuidfactory.com"
+        }
+    ],
+    "keywords": [
+        "uuid",
+        "php",
+        "uuidfactory",
+        "uuid generator",
+        "uuid validator",
+        "guid",
+        "batch generation"
+    ],
+    "homepage": "https://uuidfactory.com",
+    "support": {
+        "issues": "https://github.com/uuidfactory/uuidfactory-php/issues",
+        "source": "https://github.com/uuidfactory/uuidfactory-php"
+    },
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*",
+        "ext-curl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "UuidFactory\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
